@@ -66,7 +66,7 @@ Link GitHub https://github.com/bagjaannisa-code/AnnisaBagjaMulyani_DataAnalysisT
   
   Detail output: transaction id, platform, stock code, volume, trade value, broker name, dan transaction date.
 
-**Dashboard menggunakan Power BI**
+**Power BI Dashboard**
 
 1. Description
 
@@ -83,7 +83,7 @@ Link GitHub https://github.com/bagjaannisa-code/AnnisaBagjaMulyani_DataAnalysisT
 
   b. Data Modeling: Established relationships between the gateway and platform/broker tables.
 
-  c. Membuat dashboard yang interaktif:
+  c. Create interactive dashboard:
   
     - Column Chart: Total transactions per Broker (Metric: COUNT gateway id, dimension: broker id).
     - Column Chart: Total trade value per Platform (Metric: SUM price (platform A), amount (platform B), trade value (platform C) ).
